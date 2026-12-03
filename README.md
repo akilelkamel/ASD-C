@@ -28,6 +28,7 @@ Vous y trouverez :
 - [Chapitre 4](exercices/chapter4.md)
 - [Chapitre 5](exercices/chapter5.md)
 - [Correction du TD4](exercices/td4-correction.md)
+- [Chapitre 10](exercices/chapter10/)
   
 
 ## ✍ Examens de l'année dernière:
